@@ -77,9 +77,10 @@ jobs:
             ci-downloads-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-
             ci-downloads-${{ runner.os }}-${{ runner.arch }}-
 
+      # sqlite3 is the command-line tool macOS ships with; without it the WhatsApp exporter's tests are skipped on Linux.
       - name: Install Linux display and desktop libraries
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y xvfb libnotify4 libsecret-1-0 libappindicator3-1 libfuse2t64
+        run: sudo apt-get update && sudo apt-get install -y xvfb libnotify4 libsecret-1-0 libappindicator3-1 libfuse2t64 sqlite3
 
       - name: Install dependencies
         run: bash scripts/retry.sh npm ci
