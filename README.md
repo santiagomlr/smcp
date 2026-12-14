@@ -2,6 +2,8 @@
 
 SMCP connects your AI to your computer: WhatsApp, Gmail, Obsidian notes, tasks, calendar, reminders, Apple Notes, files, the clipboard, the terminal and app control. It needs no SMCP account, runs no servers of its own and collects no telemetry.
 
+![SMCP in action: a simulation with fictional data](docs/video/smcp-demo-en.gif)
+
 It lives in the menu bar and connects to Claude Code, Claude Desktop, Cursor, VS Code and Antigravity. Claude mobile, Claude web and ChatGPT connect through a private URL.
 
 SMCP is available in English, Spanish, Portuguese, French, German and Italian. You can pick the language on the first screen or change it anytime in Settings.

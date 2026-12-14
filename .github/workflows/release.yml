@@ -9,6 +9,7 @@ on:
       - "**.md"
       - LICENSE
       - .gitignore
+      - "docs/**"
   workflow_dispatch:
     inputs:
       dry_run:
