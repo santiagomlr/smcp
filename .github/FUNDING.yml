@@ -1,11 +1,11 @@
 # Sponsor button for SMCP.
 #
-# Every line is commented out until the donation accounts exist.
+# Active lines are live. Commented lines wait for their account to exist.
 # To turn one on: remove the "# " in front of it and replace the placeholder
 # with the real username. GitHub shows the Sponsor button as soon as one line
 # is active. Remember to also replace the matching links in README.md
 # (section "Support SMCP").
 #
 # github: REPLACE_WITH_GITHUB_SPONSORS_USERNAME   # github.com/sponsors/<username>
-# ko_fi: REPLACE_WITH_KOFI_USERNAME               # ko-fi.com/<username>
+ko_fi: santiagomlr
 # buy_me_a_coffee: REPLACE_WITH_BMC_USERNAME      # buymeacoffee.com/<username>

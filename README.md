@@ -350,13 +350,13 @@ SMCP is free, has no ads, no paid plan and no telemetry. If it saves you time, y
 <!-- DONATION LINKS: replace each REPLACE_WITH_... placeholder below with the real username once the account exists, and remove the row of any platform you don't use. Activate the same accounts in .github/FUNDING.yml. -->
 
 [![Sponsor on GitHub](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/REPLACE_WITH_GITHUB_SPONSORS_USERNAME)
-[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/REPLACE_WITH_KOFI_USERNAME)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/santiagomlr)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/REPLACE_WITH_BMC_USERNAME)
 
 | Platform | Good for | Link |
 |---|---|---|
 | GitHub Sponsors | Monthly or one-time support from your GitHub account | [github.com/sponsors/…](https://github.com/sponsors/REPLACE_WITH_GITHUB_SPONSORS_USERNAME) |
-| Ko-fi | One-time tips, no account needed | [ko-fi.com/…](https://ko-fi.com/REPLACE_WITH_KOFI_USERNAME) |
+| Ko-fi | One-time tips, no account needed | [ko-fi.com/santiagomlr](https://ko-fi.com/santiagomlr) |
 | Buy Me a Coffee | One-time or monthly, no account needed | [buymeacoffee.com/…](https://buymeacoffee.com/REPLACE_WITH_BMC_USERNAME) |
 
 Not able to donate? Starring the repository and telling someone about SMCP helps too.
