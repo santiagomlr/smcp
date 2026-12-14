@@ -8,7 +8,7 @@ SMCP is available in English, Spanish, Portuguese, French, German and Italian. Y
 
 The first time you open it, a short guided setup walks you through everything, one optional step at a time: your AI apps, WhatsApp, Gmail, notes, a note about yourself for your AI, the built-in antivirus, what else your AI may use, the night light and your other devices. It ends with prompts to try based on what you connected. You can run it again from Settings > App > Initial setup.
 
-It uses [wacli](https://github.com/openclaw/wacli) (MIT), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT) and public APIs. You can download and use SMCP for free under the [license](LICENSE). This repository does not accept contributions.
+It uses [wacli](https://github.com/openclaw/wacli) (MIT), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (MIT) and public APIs. SMCP is free and open source under the [MIT license](LICENSE), and it's kept going by donations: see [Support SMCP](#support-smcp). This repository does not accept contributions.
 
 ## Download
 
@@ -342,3 +342,25 @@ Whatever the AI reads is sent to that AI's provider.
 - The raw exports need a Mac: WhatsApp and Gmail live there. Reading WhatsApp's store uses the `sqlite3` tool that comes with macOS.
 - The app is not signed by Apple. macOS shows a warning when you open a downloaded copy. Releases are signed with SMCP's own certificate, so permissions stay on after an update; the first version signed this way asks for them once more. If SMCP already looks on in those lists, press **Turn on** in SMCP: it clears the old entry so you can switch it on for the current copy.
 - Windows shows a SmartScreen warning.
+
+## Support SMCP
+
+SMCP is free, has no ads, no paid plan and no telemetry. If it saves you time, you can help keep it going with a donation. Every donation goes to SMCP's development.
+
+<!-- DONATION LINKS: replace each REPLACE_WITH_... placeholder below with the real username once the account exists, and remove the row of any platform you don't use. Activate the same accounts in .github/FUNDING.yml. -->
+
+[![Sponsor on GitHub](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/REPLACE_WITH_GITHUB_SPONSORS_USERNAME)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/REPLACE_WITH_KOFI_USERNAME)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/REPLACE_WITH_BMC_USERNAME)
+
+| Platform | Good for | Link |
+|---|---|---|
+| GitHub Sponsors | Monthly or one-time support from your GitHub account | [github.com/sponsors/…](https://github.com/sponsors/REPLACE_WITH_GITHUB_SPONSORS_USERNAME) |
+| Ko-fi | One-time tips, no account needed | [ko-fi.com/…](https://ko-fi.com/REPLACE_WITH_KOFI_USERNAME) |
+| Buy Me a Coffee | One-time or monthly, no account needed | [buymeacoffee.com/…](https://buymeacoffee.com/REPLACE_WITH_BMC_USERNAME) |
+
+Not able to donate? Starring the repository and telling someone about SMCP helps too.
+
+## License
+
+SMCP is released under the [MIT license](LICENSE). Versions released before the switch to MIT keep the license they were published with; every version released after it is MIT. Third-party components keep their own licenses, listed in [LICENSE](LICENSE).
