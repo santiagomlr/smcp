@@ -100,6 +100,8 @@
   .repo .btn.o { background: #fff; color: var(--ink); border: 1.5px solid var(--line); }
 
   /* Always-on simulation badge */
+  .cta { margin-top: 34px; font-size: 40px; font-weight: 600; color: var(--paper); letter-spacing: -.01em; opacity: 0; padding: 16px 22px; border: 2px solid var(--amber); border-radius: 14px; display: inline-block; }
+  .cta b { color: var(--amber); font-weight: 700; }
   #sim { position: absolute; left: 40px; bottom: 34px; z-index: 50; display: flex; align-items: center; gap: 10px; padding: 9px 16px; border-radius: 10px; background: rgba(0,0,0,.42); color: #f3efe9; font-size: 17px; font-weight: 600; letter-spacing: .02em; }
   #sim i { width: 10px; height: 10px; border-radius: 50%; background: var(--amber); display: inline-block; }
   #brand { position: absolute; right: 40px; bottom: 30px; z-index: 50; display: flex; align-items: center; gap: 10px; color: rgba(243,239,233,.85); font-weight: 700; font-size: 20px; }
@@ -117,23 +119,23 @@
       <div class="screen">
         <div class="notch"></div>
         <div class="status"><span>18:42</span><span>●●● 5G</span></div>
-        <div class="chathead"><div class="avatar">IA</div><div><div class="name">Tu asistente de IA</div><div class="sub"><i></i>conectado a SMCP</div></div></div>
+        <div class="chathead"><div class="avatar" data-t="avatar"></div><div><div class="name" data-t="chatName"></div><div class="sub"><i></i><span data-t="chatSub"></span></div></div></div>
         <div class="msgs" id="s1msgs"></div>
         <div class="inputbar" id="s1input"></div>
       </div>
     </div>
-    <div class="caption"><div class="kicker">Desde el celular</div><div class="big" id="s1cap">Sin abrir la computadora.</div><div class="bar" id="s1bar"></div></div>
+    <div class="caption"><div class="kicker" data-t="kick1"></div><div class="big" id="s1cap" data-t="cap1"></div><div class="bar" id="s1bar"></div></div>
   </section>
 
   <!-- ESCENA 2: computadora, archivo -->
   <section class="scene" id="s2">
     <div class="bg" style="background: radial-gradient(1200px 800px at 35% 45%, #3d3632, #221f1d);"></div>
     <div class="window" id="s2dev">
-      <div class="titlebar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="ttl">Asistente de IA · conectado a SMCP</span></div>
+      <div class="titlebar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="ttl" data-t="winTitle"></span></div>
       <div class="msgs" id="s2msgs"></div>
       <div class="inputbar" id="s2input"></div>
     </div>
-    <div class="caption" style="width:560px;right:120px"><div class="kicker">En la computadora</div><div class="big" id="s2cap">Ni el nombre del archivo me acordaba.</div><div class="bar" id="s2bar"></div></div>
+    <div class="caption" style="width:560px;right:120px"><div class="kicker" data-t="kick2"></div><div class="big" id="s2cap" data-t="cap2"></div><div class="bar" id="s2bar"></div></div>
   </section>
 
   <!-- ESCENA 3: mañana, calendario y notas -->
@@ -143,12 +145,12 @@
       <div class="screen">
         <div class="notch"></div>
         <div class="status"><span>7:05</span><span>●●● 5G</span></div>
-        <div class="chathead"><div class="avatar">IA</div><div><div class="name">Tu asistente de IA</div><div class="sub"><i></i>conectado a SMCP</div></div></div>
+        <div class="chathead"><div class="avatar" data-t="avatar"></div><div><div class="name" data-t="chatName"></div><div class="sub"><i></i><span data-t="chatSub"></span></div></div></div>
         <div class="msgs" id="s3msgs"></div>
         <div class="inputbar" id="s3input"></div>
       </div>
     </div>
-    <div class="caption"><div class="kicker" style="color:#7a4a12">Buenos días</div><div class="big" id="s3cap">Calendario y notas, sin copiar nada a mano.</div><div class="bar" id="s3bar" style="background:var(--ink)"></div></div>
+    <div class="caption"><div class="kicker" style="color:#7a4a12" data-t="kick3"></div><div class="big" id="s3cap" data-t="cap3"></div><div class="bar" id="s3bar" style="background:var(--ink)"></div></div>
   </section>
 
   <!-- ESCENA 4: cierre, repo -->
@@ -160,75 +162,138 @@
       </div>
       <div class="body">
         <div class="top"><img src="../../../app/assets/icon.png" alt=""><div><h1>smcp</h1><div class="tags"><span class="tag a">MIT</span><span class="tag">macOS</span><span class="tag">Windows</span><span class="tag">Linux</span></div></div></div>
-        <div class="desc">Conecta tu IA con tu computadora: WhatsApp, archivos, calendario, notas y más. Sin cuentas, sin servidores propios, sin telemetría.</div>
+        <div class="desc" data-t="desc"></div>
         <div class="grid">
-          <div class="tile">WhatsApp<span>leer y resumir</span></div>
-          <div class="tile">Archivos<span>buscar y leer</span></div>
-          <div class="tile">Calendario<span>tu día</span></div>
-          <div class="tile">Notas<span>Obsidian y más</span></div>
+          <div class="tile" data-t="tile1"></div>
+          <div class="tile" data-t="tile2"></div>
+          <div class="tile" data-t="tile3"></div>
+          <div class="tile" data-t="tile4"></div>
         </div>
-        <div class="dl"><span class="btn">Descargar</span><span class="btn o">Apoyar con una donación</span></div>
+        <div class="dl"><span class="btn" data-t="download"></span><span class="btn o" data-t="donate"></span></div>
       </div>
     </div>
-    <div class="caption" style="width:560px;right:130px"><div class="kicker">Open source</div><div class="big" id="s4cap">SMCP.<br>Gratis y open source.</div><div class="bar" id="s4bar"></div></div>
+    <div class="caption" style="width:660px;right:80px"><div class="kicker">Open source</div><div class="big" id="s4cap" data-t="cap4"></div><div class="bar" id="s4bar"></div><div class="cta" id="s4cta">github.com/<b>santiagomlr/smcp</b></div></div>
   </section>
 
-  <div id="sim"><i></i>Simulación · datos ficticios</div>
+  <div id="sim"><i></i><span data-t="sim"></span></div>
   <div id="brand"><img src="../../../app/assets/icon.png" alt="">SMCP</div>
   <div id="fade"></div>
 </div>
 
 <script>
-const DURATION = 54;
+// Language: ?lang=en for English, Spanish otherwise.
+const LANG = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "es";
+const DURATION = 41.5;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const prog = (t, a, b) => clamp((t - a) / (b - a));
 const ease = x => 1 - Math.pow(1 - x, 3);
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 // Scene windows [start, end]; each fades in/out over 0.6 s.
-const SCENES = { s1: [0, 14], s2: [14, 28], s3: [28, 42], s4: [42, 54] };
+const SCENES = { s1: [0, 10.5], s2: [10.5, 21], s3: [21, 31.5], s4: [31.5, 41.5] };
 
-// Chat script per scene. Times are relative to the scene start.
-const CHATS = {
-  s1: {
-    prompt: "¿Qué me escribió el cliente por WhatsApp?",
-    type: [0.8, 3.0], send: 3.3,
-    tools: [{ at: 3.8, done: 5.4, run: "Leyendo WhatsApp…", ok: "3 mensajes leídos", code: "whatsapp_read_messages" }],
-    blocks: [
-      { at: 5.8, stream: 1.8, html: "<p><b>Cliente Demo</b> te escribió a las 17:10. En resumen:</p>" },
-      { at: 7.4, html: "<ul><li>Quiere mover la entrega del <b>jueves al viernes</b>.</li><li>Pide la factura del pedido <b>#0000-DEMO</b>.</li><li>Pregunta si puedes llamarle mañana a las 10.</li></ul>" },
-      { at: 9.4, html: "<p>¿Le preparo una respuesta para que la revises?</p>" },
-    ],
-    cap: 8.8,
+// Every word on screen, per language. Data is made up.
+const STR = {
+  es: {
+    kick1: "Desde el celular", cap1: "Sin abrir la computadora.",
+    kick2: "En la computadora", cap2: "Ni el nombre del archivo me acordaba.",
+    kick3: "Buenos días", cap3: "Calendario y notas, sin copiar nada a mano.",
+    cap4: "SMCP.<br>Gratis y open source.",
+    avatar: "IA", chatName: "Tu asistente de IA", chatSub: "conectado a SMCP", winTitle: "Asistente de IA · conectado a SMCP",
+    placeholder: "Escribe un mensaje…", sim: "Simulación · datos ficticios",
+    desc: "Conecta tu IA con tu computadora: WhatsApp, archivos, calendario, notas y más. Sin cuentas, sin servidores propios, sin telemetría.",
+    tile1: "WhatsApp<span>leer y resumir</span>", tile2: "Archivos<span>buscar y leer</span>", tile3: "Calendario<span>tu día</span>", tile4: "Notas<span>Obsidian y más</span>",
+    download: "Descargar", donate: "Apoyar con una donación",
+    s1: {
+      prompt: "¿Qué me escribió el cliente por WhatsApp?",
+      tools: [{ run: "Leyendo WhatsApp…", ok: "3 mensajes leídos" }],
+      blocks: [
+        "<p><b>Cliente Demo</b> te escribió a las 17:10. En resumen:</p>",
+        "<ul><li>Quiere mover la entrega del <b>jueves al viernes</b>.</li><li>Pide la factura del pedido <b>#0000-DEMO</b>.</li><li>Pregunta si puedes llamarle mañana a las 10.</li></ul>",
+        "<p>¿Le preparo una respuesta para que la revises?</p>",
+      ],
+    },
+    s2: {
+      prompt: "Busca el PDF de la cotización que guardé hace meses y resúmelo.",
+      tools: [{ run: "Buscando en tus archivos…", ok: "Encontré 1 PDF de cotización" }, { run: "Leyendo el PDF…", ok: "Leído" }],
+      blocks: [
+        '<div class="card file"><div class="ic">PDF</div><div><div class="fn">Documentos/2026/cotizacion_ejemplo_v3.pdf</div><div class="fm">Guardado hace 7 meses · 4 páginas</div></div></div>',
+        "<p>Es una cotización de <b>Proveedor Ejemplo S.A.</b> por 120 sillas de oficina:</p>",
+        "<ul><li>Total: <b>$48,500</b> con IVA incluido.</li><li>Entrega en 3 semanas, 50% de anticipo.</li><li>Vigencia de 30 días: <b>ya venció</b>, conviene pedir una nueva.</li></ul>",
+      ],
+    },
+    s3: {
+      prompt: "¿Qué tengo hoy?",
+      tools: [{ run: "Revisando calendario y notas…", ok: "Calendario y notas de hoy" }],
+      blocks: [
+        "<p>Buenos días. Hoy tienes <b>3 eventos</b>:</p>",
+        '<div class="card"><div class="lbl">Calendario</div><div class="row"><span class="h">09:00</span><span>Llamada con Cliente Demo</span></div><div class="row"><span class="h">13:30</span><span>Comida con el equipo</span></div><div class="row"><span class="h">17:00</span><span>Revisar propuesta Q1</span></div></div>',
+        '<div class="card"><div class="lbl">De tus notas</div><ul style="margin-top:2px"><li>Llevar la factura del pedido #0000-DEMO a la llamada.</li><li>Pendiente: pedir cotización nueva de sillas.</li></ul></div>',
+      ],
+    },
   },
-  s2: {
-    prompt: "Busca el PDF de la cotización que guardé hace meses y resúmelo.",
-    type: [0.8, 3.4], send: 3.7,
-    tools: [
-      { at: 4.1, done: 5.6, run: "Buscando en tus archivos…", ok: "Encontré 1 PDF de cotización", code: "file_search" },
-      { at: 5.8, done: 6.9, run: "Leyendo el PDF…", ok: "Leído", code: "file_read" },
-    ],
-    blocks: [
-      { at: 7.1, html: '<div class="card file"><div class="ic">PDF</div><div><div class="fn">Documentos/2026/cotizacion_ejemplo_v3.pdf</div><div class="fm">Guardado hace 7 meses · 4 páginas</div></div></div>' },
-      { at: 8.0, stream: 1.4, html: "<p>Es una cotización de <b>Proveedor Ejemplo S.A.</b> por 120 sillas de oficina:</p>" },
-      { at: 9.4, html: "<ul><li>Total: <b>$48,500</b> con IVA incluido.</li><li>Entrega en 3 semanas, 50% de anticipo.</li><li>Vigencia de 30 días: <b>ya venció</b>, conviene pedir una nueva.</li></ul>" },
-    ],
-    cap: 8.6,
+  en: {
+    kick1: "From your phone", cap1: "No need to open the laptop.",
+    kick2: "On your computer", cap2: "I didn't even remember the file name.",
+    kick3: "Good morning", cap3: "Calendar and notes, no copy and paste.",
+    cap4: "SMCP.<br>Free and open source.",
+    avatar: "AI", chatName: "Your AI assistant", chatSub: "connected to SMCP", winTitle: "AI assistant · connected to SMCP",
+    placeholder: "Type a message…", sim: "Simulation · fictional data",
+    desc: "Connects your AI to your computer: WhatsApp, files, calendar, notes and more. No accounts, no servers of its own, no telemetry.",
+    tile1: "WhatsApp<span>read and summarize</span>", tile2: "Files<span>search and read</span>", tile3: "Calendar<span>your day</span>", tile4: "Notes<span>Obsidian and more</span>",
+    download: "Download", donate: "Support with a donation",
+    s1: {
+      prompt: "What did the client send me on WhatsApp?",
+      tools: [{ run: "Reading WhatsApp…", ok: "Read 3 messages" }],
+      blocks: [
+        "<p><b>Demo Client</b> wrote to you at 5:10 PM. In short:</p>",
+        "<ul><li>They want to move the delivery from <b>Thursday to Friday</b>.</li><li>They need the invoice for order <b>#0000-DEMO</b>.</li><li>They ask if you can call tomorrow at 10.</li></ul>",
+        "<p>Want me to draft a reply for you to review?</p>",
+      ],
+    },
+    s2: {
+      prompt: "Find the PDF quote I saved months ago and summarize it.",
+      tools: [{ run: "Searching your files…", ok: "Found 1 PDF quote" }, { run: "Reading the PDF…", ok: "Read" }],
+      blocks: [
+        '<div class="card file"><div class="ic">PDF</div><div><div class="fn">Documents/2026/quote_example_v3.pdf</div><div class="fm">Saved 7 months ago · 4 pages</div></div></div>',
+        "<p>It's a quote from <b>Example Supplier Inc.</b> for 120 office chairs:</p>",
+        "<ul><li>Total: <b>$48,500</b>, tax included.</li><li>Delivery in 3 weeks, 50% upfront.</li><li>Valid for 30 days: <b>it has expired</b>, so ask for a new one.</li></ul>",
+      ],
+    },
+    s3: {
+      prompt: "What's on today?",
+      tools: [{ run: "Checking calendar and notes…", ok: "Today's calendar and notes" }],
+      blocks: [
+        "<p>Good morning. You have <b>3 events</b> today:</p>",
+        '<div class="card"><div class="lbl">Calendar</div><div class="row"><span class="h">09:00</span><span>Call with Demo Client</span></div><div class="row"><span class="h">13:30</span><span>Team lunch</span></div><div class="row"><span class="h">17:00</span><span>Review Q1 proposal</span></div></div>',
+        '<div class="card"><div class="lbl">From your notes</div><ul style="margin-top:2px"><li>Bring the invoice for order #0000-DEMO to the call.</li><li>To do: ask for a new chair quote.</li></ul></div>',
+      ],
+    },
   },
-  s3: {
-    prompt: "¿Qué tengo hoy?",
-    type: [0.8, 1.9], send: 2.2,
-    tools: [{ at: 2.6, done: 4.2, run: "Revisando calendario y notas…", ok: "Calendario y notas de hoy", code: "daily_brief" }],
-    blocks: [
-      { at: 4.5, stream: 1.0, html: "<p>Buenos días. Hoy tienes <b>3 eventos</b>:</p>" },
-      { at: 5.5, html: '<div class="card"><div class="lbl">Calendario</div><div class="row"><span class="h">09:00</span><span>Llamada con Cliente Demo</span></div><div class="row"><span class="h">13:30</span><span>Comida con el equipo</span></div><div class="row"><span class="h">17:00</span><span>Revisar propuesta Q1</span></div></div>' },
-      { at: 6.8, html: '<div class="card"><div class="lbl">De tus notas</div><ul style="margin-top:2px"><li>Llevar la factura del pedido #0000-DEMO a la llamada.</li><li>Pendiente: pedir cotización nueva de sillas.</li></ul></div>' },
-    ],
-    cap: 8.2,
-  },
+}[LANG];
+
+// Timing per scene, relative to the scene start. Each scene lasts 10.5 s.
+const TIMING = {
+  s1: { type: [0.5, 2.2], send: 2.4, tools: [{ at: 2.7, done: 3.9, code: "whatsapp_read_messages" }],
+        blocks: [{ at: 4.1, stream: 1.1 }, { at: 5.2 }, { at: 6.4 }], cap: 5.4 },
+  s2: { type: [0.5, 2.5], send: 2.7, tools: [{ at: 3.0, done: 4.1, code: "file_search" }, { at: 4.2, done: 5.0, code: "file_read" }],
+        blocks: [{ at: 5.2 }, { at: 5.8, stream: 0.9 }, { at: 6.8 }], cap: 5.6 },
+  s3: { type: [0.5, 1.3], send: 1.5, tools: [{ at: 1.8, done: 3.0, code: "daily_brief" }],
+        blocks: [{ at: 3.2, stream: 0.7 }, { at: 4.0 }, { at: 5.0 }], cap: 4.6 },
 };
 
-const S4CAP = 2.6;
+// Merge timing and text into the chat script.
+const CHATS = {};
+for (const [id, tm] of Object.entries(TIMING)) {
+  const tx = STR[id];
+  CHATS[id] = { ...tm, prompt: tx.prompt,
+    tools: tm.tools.map((tl, i) => ({ ...tl, ...tx.tools[i] })),
+    blocks: tm.blocks.map((bl, i) => ({ ...bl, html: tx.blocks[i] })) };
+}
+document.documentElement.lang = LANG;
+document.querySelectorAll("[data-t]").forEach(el => { el.innerHTML = STR[el.dataset.t]; });
+
+const S4CAP = 2.0, S4CTA = 3.2;
 // How far right each device starts so it sits centered before its caption appears.
 const CENTER = { s1: 395, s2: 330, s3: 395, s4: 330 };
 const built = {};
@@ -259,12 +324,12 @@ function buildChat(id) {
 function renderChat(id, lt) {
   const c = CHATS[id], b = built[id];
   // Input bar: typing then clear on send.
-  if (lt < c.type[0]) b.input.innerHTML = '<span class="ph">Escribe un mensaje…</span>';
+  if (lt < c.type[0]) b.input.innerHTML = `<span class="ph">${STR.placeholder}</span>`;
   else if (lt < c.send) {
     const n = Math.round(c.prompt.length * prog(lt, c.type[0], c.type[1]));
     const caretOn = Math.floor(lt * 2.2) % 2 === 0 || n < c.prompt.length;
     b.input.innerHTML = esc(c.prompt.slice(0, n)) + (caretOn ? '<span class="caret"></span>' : "");
-  } else b.input.innerHTML = '<span class="ph">Escribe un mensaje…</span>';
+  } else b.input.innerHTML = `<span class="ph">${STR.placeholder}</span>`;
   pop(b.user, lt, c.send);
   c.tools.forEach((tl, i) => {
     const el = b.tools[i]; pop(el, lt, tl.at);
@@ -318,7 +383,8 @@ function render(t) {
   }
   // Closing scene.
   const lt4 = t - SCENES.s4[0];
-  document.querySelectorAll("#s4 .tile").forEach((tile, i) => pop(tile, lt4, 1.2 + i * 0.25));
+  document.querySelectorAll("#s4 .tile").forEach((tile, i) => pop(tile, lt4, 0.8 + i * 0.2));
+  pop(document.getElementById("s4cta"), lt4, S4CTA);
   caption("s4", lt4, S4CAP);
   document.getElementById("brand").style.opacity = 1 - prog(t, SCENES.s4[0], SCENES.s4[0] + 0.6);
   document.getElementById("fade").style.opacity = prog(t, DURATION - 0.8, DURATION);
