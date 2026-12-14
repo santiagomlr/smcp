@@ -39,7 +39,7 @@
     "electron-builder": "26.18.0"
   },
   "author": "Santiago MLR",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "repository": "github:santiagomlr/smcp",
   "main": "app/main.js",
   "desktopName": "smcp.desktop",

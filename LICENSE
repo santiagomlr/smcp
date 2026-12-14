@@ -1,32 +1,32 @@
-SMCP
-Copyright (c) 2026 Santiago MLR. Todos los derechos reservados.
+MIT License
 
-Se te permite descargar, instalar y usar SMCP sin costo.
+Copyright (c) 2026 Santiago MLR
 
-No se te permite modificar el código, redistribuirlo, venderlo ni publicar obras
-derivadas sin autorización previa y por escrito del titular. El código es visible
-para que puedas revisar qué hace la app. Eso no otorga derechos adicionales.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-SMCP SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO. EL TITULAR NO ES
-RESPONSABLE DE NINGÚN DAÑO, PÉRDIDA DE DATOS O RESTRICCIÓN DE CUENTAS DERIVADOS
-DE SU USO. SMCP usa integraciones no oficiales: úsala bajo tu propio riesgo.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Componentes de terceros:
-- wacli, licencia MIT: https://github.com/openclaw/wacli
-- whisper.cpp, licencia MIT: https://github.com/ggml-org/whisper.cpp
-- Gabarito e Instrument Sans, SIL Open Font License 1.1: app/ui/fonts/
-- Dependencias de npm: cada una conserva su propia licencia.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ---
 
-SMCP
-Copyright (c) 2026 Santiago MLR. All rights reserved.
+Third-party components / Componentes de terceros:
+- wacli, MIT License: https://github.com/openclaw/wacli
+- whisper.cpp, MIT License: https://github.com/ggml-org/whisper.cpp
+- Gabarito and Instrument Sans, SIL Open Font License 1.1: app/ui/fonts/
+- npm dependencies: each keeps its own license.
 
-You may download, install and use SMCP free of charge.
-
-You may not modify, redistribute, sell or publish derivative works of this code
-without the prior written permission of the copyright holder. The source is
-visible so you can review what the app does. That grants no additional rights.
-
-SMCP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE COPYRIGHT HOLDER IS
-NOT LIABLE FOR ANY DAMAGE, DATA LOSS OR ACCOUNT RESTRICTION ARISING FROM ITS USE.
+SMCP uses unofficial integrations (such as wacli for WhatsApp). Use them at
+your own risk; see Limitations in README.md.
